@@ -92,3 +92,12 @@ Las imágenes de img/recetas/ son ilustraciones vectoriales originales de NEXORA
 
 ## Videos (img/barismo/)
 Cápsulas editadas por NEXORA a partir de videos proporcionados por David Valle: portada, marca de agua y cierre de marca; se recortó la invitación final de redes.
+
+## Imagen principal
+- img/hero-nexora.webp: composición de NEXORA con img/cafe/latteart.webp (Vladimir Srajber), img/pizza/hornolena.webp (Katie Barget) e img/pan/masamadre.webp (Natalia Olivera), fotos de Pexels.
+- img/barismo/nexora-bloom.mp4: cápsula editada por NEXORA a partir de un video de David Valle.
+
+## Recetas, regiones y laboratorios (v14)
+- img/recetas/*.webp: imágenes generadas por NEXORA (render con relieve, luz y sombras) a partir de los ingredientes de cada receta. No son fotografías.
+- img/gt/*.webp: paisajes generados por NEXORA para cada región.
+- Laboratorios: capa de material (relieve y brillo) aplicada a las ilustraciones interactivas.
