@@ -101,3 +101,7 @@ Cápsulas editadas por NEXORA a partir de videos proporcionados por David Valle:
 - img/recetas/*.webp: imágenes generadas por NEXORA (render con relieve, luz y sombras) a partir de los ingredientes de cada receta. No son fotografías.
 - img/gt/*.webp: paisajes generados por NEXORA para cada región.
 - Laboratorios: capa de material (relieve y brillo) aplicada a las ilustraciones interactivas.
+
+## Revista NUOVO (img/revista)
+
+Fotografías propias de David Valle y su archivo de prensa: Revista Sala (feb. 2017), La Prensa de Occidente y la revista NUOVO (2022). Las bolsas de café son diseños de NUOVO tomados de la revista original. Uso exclusivo de NUOVO Consulting Group.

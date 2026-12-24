@@ -1,27 +1,84 @@
 {
   "id": "./",
-  "name": "NEXORA — Gastronomic Intelligence",
-  "short_name": "NEXORA",
-  "description": "Laboratorio gastronómico: barismo, panadería, pizza y costos. Ciencia, precisión y dominio gastronómico.",
+  "name": "NUOVO Consulting Group",
+  "short_name": "NUOVO",
+  "description": "Mesa de trabajo del consultor gastronómico: fichas técnicas, costos, barismo, panadería y pizza. Ciencia, precisión y dominio gastronómico.",
   "lang": "es",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
-  "background_color": "#0E1511",
-  "theme_color": "#0E1511",
-  "categories": ["food", "education", "productivity"],
+  "background_color": "#13211A",
+  "theme_color": "#13211A",
+  "categories": [
+    "food",
+    "education",
+    "productivity"
+  ],
   "icons": [
-    { "src": "nexora-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "nexora-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "nexora-icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
-    { "src": "nexora-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "nuovo-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "nuovo-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "nuovo-icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "nuovo-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "Barismo", "short_name": "Barismo", "url": "./#barismo", "icons": [{ "src": "nexora-icon-192.png", "sizes": "192x192" }] },
-    { "name": "Panadería", "short_name": "Panadería", "url": "./#panaderia", "icons": [{ "src": "nexora-icon-192.png", "sizes": "192x192" }] },
-    { "name": "Costos", "short_name": "Costos", "url": "./#costos", "icons": [{ "src": "nexora-icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "Barismo",
+      "short_name": "Barismo",
+      "url": "./#barismo",
+      "icons": [
+        {
+          "src": "nuovo-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Panadería",
+      "short_name": "Panadería",
+      "url": "./#panaderia",
+      "icons": [
+        {
+          "src": "nuovo-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Costos",
+      "short_name": "Costos",
+      "url": "./#costos",
+      "icons": [
+        {
+          "src": "nuovo-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }

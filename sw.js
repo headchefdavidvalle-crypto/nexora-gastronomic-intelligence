@@ -1,22 +1,22 @@
-/* NEXORA · service worker
+/* NUOVO · service worker
    - HTML y manifest: primero la red (las actualizaciones llegan solas).
    - Íconos y tipografías: primero la caché (carga instantánea y sin conexión).
    Al publicar cambios grandes, sube el número de VERSION. */
-const VERSION = 'nexora-v14';
+const VERSION = 'nuovo-v21';
 const SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './nexora-mark.png',
-  './nexora-icon-192.png',
-  './nexora-icon-512.png',
-  './nexora-icon-maskable-192.png',
-  './nexora-icon-maskable-512.png',
+  './nuovo-mark.png',
+  './nuovo-icon-192.png',
+  './nuovo-icon-512.png',
+  './nuovo-icon-maskable-192.png',
+  './nuovo-icon-maskable-512.png',
   './apple-touch-icon.png',
   './favicon-32.png',
   './favicon-48.png',
   './fonts/bricolage.woff2',
-  './fonts/big-shoulders.woff2',
+  './fonts/fraunces.woff2',
   './fonts/plex-mono.woff2'
 ];
 
